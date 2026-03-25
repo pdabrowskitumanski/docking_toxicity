@@ -1,0 +1,17 @@
+[project]
+name = "docking"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11,<3.12"
+# PyPI `rdkit` (not `rdkit-pypi`). `rdkit<2025`: 2025.x has no macOS x86_64 wheels. Tellurium omitted (pulls NumPy 2.x).
+dependencies = [
+    "click>=8.3.1",
+    "matplotlib>=3.10.8",
+    "numpy>=1.26.0,<2.0.0",
+    "openbabel-wheel>=3.1.1.23",
+    "pysb>=1.17.0",
+    "python-dotenv>=1.2.2",
+    "rdkit>=2024.9.6,<2025",
+    "rich>=14.3.3",
+    "scipy>=1.11.0",
+]

@@ -1,0 +1,17 @@
+# Project data / local files
+pliki/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+ENV/
+env/
